@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "start_issue_date": "2001-01-01",
   "cofo_start_date": "2005-01-01",
   "pipeline_start_issue_date": "2005-01-01",
   "stalled_after_years": 5,
   "status_counts": {
-    "S": 6996,
-    "F": 35343,
-    "C": 74570,
-    "P": 17961
+    "S": 7013,
+    "F": 35660,
+    "C": 74299,
+    "P": 17993
   }
 }
